@@ -44,6 +44,6 @@ VIII: Recomendaciones de los servicios
 
 IX: Prácticas de gestión
 
-50. 
+50. Gestión del tiempo
 
 X: Siendo más increíble
